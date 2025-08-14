@@ -14,14 +14,14 @@ export const apps: App[] = [
     name: "NutriSnap Analyzer",
     slug: "nutrisnap-analyzer",
     description: "Analyze food nutrition from a photo.",
-    url: "https://nutrisnap-analyzer.vercel.app/",
+    url: "https://fs-nbala.vercel.app/",
     icon: Camera,
   },
   {
     name: "NutriSage AI",
     slug: "nutrisage-ai",
     description: "AI-powered diet and nutrition advice.",
-    url: "https://nutrisage-ai.vercel.app/",
+    url: "https://nutri-chatbot-lemon.vercel.app/",
     icon: BrainCircuit,
   },
   {
